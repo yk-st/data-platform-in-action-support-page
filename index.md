@@ -5,8 +5,8 @@
 <head>
   <meta property="og:title" content="Data Platform" />
   <meta property="og:description" content="Data Platform" />
-  <meta property="og:image" content="https://github.com/yk-st/2nd_edition_bigdataplatform_and_engineering/blob/main/title.png" />
-  <meta property="og:url" content="https://yk-st.github.io/2nd_edition_bigdataplatform_and_engineering/" />
+  <meta property="og:image" content="https://github.com/yk-st/data-platform-in-action-support-page/blob/main/title.png" />
+  <meta property="og:url" content="https://yk-st.github.io/data-platform-in-action-support-page/" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/title.png" type="image/x-icon">
 </head>
